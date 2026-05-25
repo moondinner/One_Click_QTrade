@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(./venv/Scripts/pip install *)",
+      "Bash(./venv/Scripts/python.exe -c \"import PyQt5; print\\(PyQt5.__version__\\)\")",
+      "Bash(./venv/Scripts/python.exe -c \"from PyQt5 import QtWidgets; print\\('PyQt5 OK'\\)\")",
+      "Bash(mkdir -p .vscode 2>&1 && echo \"done\")"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Administrator\\Desktop\\One_Click_Grid"
+    ]
+  }
+}

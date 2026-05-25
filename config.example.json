@@ -1,0 +1,30 @@
+{
+  "exchange": "binance",
+  "use_testnet": true,
+
+  "symbol": "BTC/USDT",
+  "side": "Long",
+
+  "timeframe_for_atr": "1h",
+  "atr_period": 14,
+
+  "leverage": 5,
+  "margin_mode": "cross",
+
+  "total_usdt": 100,
+  "market_ratio": 0.3,
+  "grid_ratio": 0.7,
+
+  "grid_levels": 10,
+  "grid_lower_atr_mult": 1.0,
+  "grid_upper_atr_mult": 1.0,
+
+  "poll_interval_seconds": 3,
+
+  "price_rounding": "auto",
+  "min_notional_multiplier": 1.05,
+
+  "apiKey": "PUT_YOUR_API_KEY_HERE",
+  "apiSecret": "PUT_YOUR_API_SECRET_HERE"
+}
+
